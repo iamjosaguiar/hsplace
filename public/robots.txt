@@ -1,3 +1,90 @@
+# H's Place Hair Studio — robots.txt
+# Canonical host: https://www.hsplace.com.au
+
+# ============================================================
+# Default — allow all standard crawlers
+# ============================================================
 User-agent: *
 Allow: /
-Sitemap: https://hsplace.com.au/sitemap.xml
+Disallow: /api/
+Disallow: /admin/
+
+# ============================================================
+# OPENAI
+# ============================================================
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# ============================================================
+# ANTHROPIC (Claude)
+# ============================================================
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# ============================================================
+# GOOGLE AI
+# ============================================================
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Google-NotebookLM
+Allow: /
+
+# ============================================================
+# PERPLEXITY
+# ============================================================
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ============================================================
+# BING / MICROSOFT
+# ============================================================
+User-agent: Bingbot
+Allow: /
+
+# ============================================================
+# META
+# ============================================================
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# ============================================================
+# APPLE
+# ============================================================
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ============================================================
+# SITEMAP
+# ============================================================
+Sitemap: https://www.hsplace.com.au/sitemap.xml

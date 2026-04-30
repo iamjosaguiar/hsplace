@@ -7,10 +7,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1a1a1a" />
 
-    <!-- Fallback Meta (overridden per-page by react-helmet-async) -->
+    <!-- Fallback Meta (overridden per-page by react-helmet-async after JS loads) -->
     <title>H's Place Hair Studio Melton | Blonde & Balayage Specialists Since 2004</title>
     <meta name="description" content="H's Place Hair Studio — Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting & hair extensions at 41 McKenzie St, Melton VIC 3337." />
     <meta name="keywords" content="hair salon melton, hairdresser melton, balayage melton, blonde specialist melton, hair extensions melton, keune colourist melton, hair colour melton, best hairdresser melton, hair studio melton vic, balayage specialist near me, hair salon near me melton" />
+    <link rel="canonical" href="https://www.hsplace.com.au/" />
 
     <!-- Geo Meta (Local SEO) -->
     <meta name="geo.region" content="AU-VIC" />
@@ -21,13 +22,123 @@
     <!-- Robots -->
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
+    <!-- Open Graph (fallback — overridden per-page) -->
+    <meta property="og:title" content="H's Place Hair Studio Melton | Blonde & Balayage Specialists Since 2004" />
+    <meta property="og:description" content="Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting & hair extensions at 41 McKenzie St, Melton VIC 3337." />
+    <meta property="og:url" content="https://www.hsplace.com.au/" />
+    <meta property="og:image" content="https://www.hsplace.com.au/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="H's Place Hair Studio" />
+    <meta property="og:locale" content="en_AU" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="H's Place Hair Studio Melton | Blonde & Balayage Specialists Since 2004" />
+    <meta name="twitter:description" content="Melton's award-winning blonde and balayage specialists since 2004." />
+    <meta name="twitter:image" content="https://www.hsplace.com.au/logo.png" />
+
     <!-- Preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400;1,9..40,500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+
+    <!-- LocalBusiness / HairSalon JSON-LD (always present, even before JS) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "@id": "https://www.hsplace.com.au/#hairsalon",
+  "name": "H's Place Hair Studio",
+  "alternateName": "HS Place",
+  "description": "Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting and hair extensions.",
+  "url": "https://www.hsplace.com.au/",
+  "telephone": "+61397469001",
+  "email": "Hsplace0@gmail.com",
+  "image": "https://www.hsplace.com.au/logo.png",
+  "logo": "https://www.hsplace.com.au/logo.png",
+  "foundingDate": "2004",
+  "priceRange": "$$",
+  "currenciesAccepted": "AUD",
+  "paymentAccepted": "Cash, Credit Card, EFTPOS, Afterpay, Zippay",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "41 McKenzie St",
+    "addressLocality": "Melton",
+    "addressRegion": "VIC",
+    "postalCode": "3337",
+    "addressCountry": "AU"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -37.6839, "longitude": 144.5800 },
+  "hasMap": "https://maps.google.com/?q=41+McKenzie+St+Melton+VIC+3337",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday"], "opens": "09:00", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday"], "opens": "09:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/HsPlaceHairStudio",
+    "https://www.instagram.com/hsplacehairstudio",
+    "https://www.tiktok.com/@hs.place.hair.stu"
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Melton" },
+    { "@type": "City", "name": "Melton South" },
+    { "@type": "City", "name": "Melton West" },
+    { "@type": "City", "name": "Brookfield" },
+    { "@type": "City", "name": "Kurunjang" },
+    { "@type": "City", "name": "Bacchus Marsh" },
+    { "@type": "City", "name": "Caroline Springs" },
+    { "@type": "City", "name": "Hillside" }
+  ],
+  "knowsAbout": ["Balayage","Blonde Hair Specialist","Hair Colouring","Keune Hair Colour","Hair Extensions","Precision Hair Cutting","Hair Styling"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cut & Styling Services", "url": "https://www.hsplace.com.au/services/cut-styling" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hair Colour & Balayage", "url": "https://www.hsplace.com.au/services/hair-colour" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hair Extensions", "url": "https://www.hsplace.com.au/services/hair-extensions" } }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "bestRating": "5",
+    "ratingCount": "149",
+    "reviewCount": "149"
+  }
+}
+    </script>
+
+    <!-- WebSite + SearchAction -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "H's Place Hair Studio",
+  "url": "https://www.hsplace.com.au/",
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": "https://apps.kitomba.com/bookings/hsplace",
+    "name": "Book Online"
+  }
+}
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main style="font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:24px;line-height:1.6;color:#222;">
+        <h1>H's Place Hair Studio Melton</h1>
+        <p>Melton's award-winning blonde &amp; balayage specialists since 2004. Keune master colourists, precision cutting and hair extensions.</p>
+        <p><strong>Address:</strong> 41 McKenzie St, Melton VIC 3337<br />
+           <strong>Phone:</strong> <a href="tel:0397469001">(03) 9746 9001</a><br />
+           <strong>Hours:</strong> Mon–Wed 9–5:30, Thu–Fri 9–9, Sat 9–5</p>
+        <p><a href="https://apps.kitomba.com/bookings/hsplace">Book online with Kitomba</a></p>
+        <h2>Services</h2>
+        <ul>
+          <li><a href="/services/cut-styling">Cut &amp; styling</a></li>
+          <li><a href="/services/hair-colour">Hair colour &amp; balayage</a></li>
+          <li><a href="/services/hair-extensions">Hair extensions (tape, weft, K-tip)</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

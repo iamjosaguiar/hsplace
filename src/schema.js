@@ -1,15 +1,17 @@
+const SITE = 'https://www.hsplace.com.au'
+
 export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "HairSalon",
-  "@id": "https://hsplace.com.au/#hairsalon",
+  "@id": `${SITE}/#hairsalon`,
   "name": "H's Place Hair Studio",
   "alternateName": "HS Place",
   "description": "Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting and hair extensions.",
-  "url": "https://hsplace.com.au",
+  "url": SITE,
   "telephone": "+61397469001",
   "email": "Hsplace0@gmail.com",
-  "image": "https://hsplace.com.au/logo.png",
-  "logo": "https://hsplace.com.au/logo.png",
+  "image": `${SITE}/logo.png`,
+  "logo": `${SITE}/logo.png`,
   "foundingDate": "2004",
   "priceRange": "$$",
   "currenciesAccepted": "AUD",
@@ -125,7 +127,7 @@ export const webSiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "H's Place Hair Studio",
-  "url": "https://hsplace.com.au",
+  "url": SITE,
   "potentialAction": {
     "@type": "ReserveAction",
     "target": "https://apps.kitomba.com/bookings/hsplace",
@@ -146,13 +148,47 @@ export function breadcrumbSchema(items) {
   }
 }
 
+export function faqSchema(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": items.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": { "@type": "Answer", "text": item.a }
+    }))
+  }
+}
+
+export function serviceSchema({ name, description, slug, serviceType }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": name,
+    "description": description,
+    "serviceType": serviceType || name,
+    "url": `${SITE}/services/${slug}`,
+    "provider": { "@id": `${SITE}/#hairsalon` },
+    "areaServed": [
+      { "@type": "City", "name": "Melton" },
+      { "@type": "City", "name": "Melton South" },
+      { "@type": "City", "name": "Melton West" },
+      { "@type": "City", "name": "Brookfield" },
+      { "@type": "City", "name": "Kurunjang" },
+      { "@type": "City", "name": "Bacchus Marsh" },
+      { "@type": "City", "name": "Caroline Springs" },
+      { "@type": "City", "name": "Hillside" }
+    ]
+  }
+}
+
 export const imageGallerySchema = {
   "@context": "https://schema.org",
   "@type": "ImageGallery",
   "name": "H's Place Hair Studio Gallery",
   "description": "Hair transformations by H's Place Hair Studio in Melton — balayage, blonde specialist, colour, cutting and extensions.",
-  "url": "https://hsplace.com.au/gallery",
-  "about": { "@id": "https://hsplace.com.au/#hairsalon" }
+  "url": `${SITE}/gallery`,
+  "about": { "@id": `${SITE}/#hairsalon` }
 }
 
 export const contactPageSchema = {
@@ -160,8 +196,8 @@ export const contactPageSchema = {
   "@type": "ContactPage",
   "name": "Contact H's Place Hair Studio",
   "description": "Get in touch with H's Place Hair Studio in Melton. Call (03) 9746 9001 or visit us at 41 McKenzie St, Melton VIC 3337.",
-  "url": "https://hsplace.com.au/contact",
-  "mainEntity": { "@id": "https://hsplace.com.au/#hairsalon" }
+  "url": `${SITE}/contact`,
+  "mainEntity": { "@id": `${SITE}/#hairsalon` }
 }
 
 export const aboutPageSchema = {
@@ -169,6 +205,6 @@ export const aboutPageSchema = {
   "@type": "AboutPage",
   "name": "About H's Place Hair Studio",
   "description": "Learn about Melton's award-winning hair salon, established in 2004. Keune master colourists and advanced cutting specialists.",
-  "url": "https://hsplace.com.au/about",
-  "mainEntity": { "@id": "https://hsplace.com.au/#hairsalon" }
+  "url": `${SITE}/about`,
+  "mainEntity": { "@id": `${SITE}/#hairsalon` }
 }

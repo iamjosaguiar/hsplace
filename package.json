@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "postbuild": "node scripts/indexnow.mjs",
+    "preview": "vite preview",
+    "indexnow": "node scripts/indexnow.mjs --force"
   },
   "dependencies": {
     "react": "^18.3.1",

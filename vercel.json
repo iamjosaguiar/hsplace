@@ -3,11 +3,39 @@
     { "source": "/about/", "destination": "/about", "statusCode": 301 },
     { "source": "/gallery/", "destination": "/gallery", "statusCode": 301 },
     { "source": "/gallery-2/", "destination": "/gallery", "statusCode": 301 },
+    { "source": "/gallery-2", "destination": "/gallery", "statusCode": 301 },
     { "source": "/contact/", "destination": "/contact", "statusCode": 301 },
-    { "source": "/book-online/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 }
+    { "source": "/services/", "destination": "/services", "statusCode": 301 },
+
+    { "source": "/cut-styling-services/", "destination": "/services/cut-styling", "statusCode": 301 },
+    { "source": "/cut-styling-services", "destination": "/services/cut-styling", "statusCode": 301 },
+    { "source": "/hair-extensions/", "destination": "/services/hair-extensions", "statusCode": 301 },
+    { "source": "/hair-extensions", "destination": "/services/hair-extensions", "statusCode": 301 },
+    { "source": "/services/hair-extensions/", "destination": "/services/hair-extensions", "statusCode": 301 },
+    { "source": "/hair-colour/", "destination": "/services/hair-colour", "statusCode": 301 },
+    { "source": "/hair-colour", "destination": "/services/hair-colour", "statusCode": 301 },
+    { "source": "/hair-color/", "destination": "/services/hair-colour", "statusCode": 301 },
+    { "source": "/hair-color", "destination": "/services/hair-colour", "statusCode": 301 },
+
+    { "source": "/appointments/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
+    { "source": "/appointments", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
+    { "source": "/book-online/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
+    { "source": "/book-online", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
+    { "source": "/book/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
+    { "source": "/book", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/services/cut-styling", "destination": "/index.html" },
+    { "source": "/services/hair-colour", "destination": "/index.html" },
+    { "source": "/services/hair-extensions", "destination": "/index.html" },
+    { "source": "/areas/bacchus-marsh", "destination": "/index.html" },
+    { "source": "/areas/caroline-springs", "destination": "/index.html" },
+    { "source": "/areas/melton-south", "destination": "/index.html" },
+    { "source": "/areas/melton-west", "destination": "/index.html" },
+    { "source": "/gallery", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" }
   ],
   "headers": [
     {
@@ -20,6 +48,33 @@
       "source": "/images/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
       ]
     }
   ]

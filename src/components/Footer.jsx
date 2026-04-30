@@ -8,6 +8,18 @@ const footerLinks = [
   { label: 'Contact', to: '/contact' },
 ]
 
+const serviceLinks = [
+  { label: 'Hair Extensions', to: '/services/hair-extensions' },
+  { label: 'Hair Colour & Balayage', to: '/services/hair-colour' },
+  { label: 'Cut & Styling', to: '/services/cut-styling' },
+]
+
+const areaLinks = [
+  { label: 'Melton', to: '/' },
+  { label: 'Bacchus Marsh', to: '/areas/bacchus-marsh' },
+  { label: 'Caroline Springs', to: '/areas/caroline-springs' },
+]
+
 const hours = [
   { day: 'Mon–Wed', time: '9:00am – 5:30pm' },
   { day: 'Thu–Fri', time: '9:00am – 9:00pm' },
@@ -19,10 +31,10 @@ export default function Footer() {
     <footer className="bg-neutral-900 relative" itemScope itemType="https://schema.org/HairSalon">
       {/* Main footer */}
       <div className="max-w-6xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-10 md:gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-10 md:gap-8">
 
           {/* Brand */}
-          <div className="col-span-2 md:col-span-1">
+          <div className="col-span-2 md:col-span-3 lg:col-span-2">
             <Link to="/">
               <img
                 src="/logo.png"
@@ -59,6 +71,30 @@ export default function Footer() {
               <a href="https://apps.kitomba.com/bookings/hsplace" target="_blank" rel="noopener noreferrer" className="font-sans text-sage-400 text-sm hover:text-sage-300 transition-colors duration-300">
                 Book Online
               </a>
+            </div>
+          </nav>
+
+          {/* Services */}
+          <nav aria-label="Services">
+            <h3 className="font-sans text-white text-xs tracking-[0.15em] uppercase mb-4">Services</h3>
+            <div className="flex flex-col gap-2.5">
+              {serviceLinks.map((link) => (
+                <Link key={link.to} to={link.to} className="font-sans text-neutral-500 text-sm hover:text-white transition-colors duration-300">
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </nav>
+
+          {/* Areas */}
+          <nav aria-label="Areas served">
+            <h3 className="font-sans text-white text-xs tracking-[0.15em] uppercase mb-4">Areas</h3>
+            <div className="flex flex-col gap-2.5">
+              {areaLinks.map((link) => (
+                <Link key={link.to + link.label} to={link.to} className="font-sans text-neutral-500 text-sm hover:text-white transition-colors duration-300">
+                  {link.label}
+                </Link>
+              ))}
             </div>
           </nav>
 
