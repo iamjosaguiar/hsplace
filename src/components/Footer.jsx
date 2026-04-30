@@ -16,6 +16,10 @@ const serviceLinks = [
 
 const areaLinks = [
   { label: 'Melton', to: '/' },
+  { label: 'Melton South', to: '/areas/melton-south' },
+  { label: 'Melton West', to: '/areas/melton-west' },
+  { label: 'Brookfield', to: '/areas/brookfield' },
+  { label: 'Kurunjang', to: '/areas/kurunjang' },
   { label: 'Bacchus Marsh', to: '/areas/bacchus-marsh' },
   { label: 'Caroline Springs', to: '/areas/caroline-springs' },
 ]

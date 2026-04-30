@@ -27,8 +27,14 @@ Melton, Melton South, Melton West, Brookfield, Kurunjang, Bacchus Marsh, Carolin
 - [About](https://www.hsplace.com.au/about): The salon's story, values, and team.
 - [Gallery](https://www.hsplace.com.au/gallery): Recent transformations.
 - [Contact](https://www.hsplace.com.au/contact): Address, phone, hours, map.
-- [Bacchus Marsh hair salon](https://www.hsplace.com.au/areas/bacchus-marsh): Serving Bacchus Marsh clients.
-- [Caroline Springs hair salon](https://www.hsplace.com.au/areas/caroline-springs): Serving Caroline Springs clients.
+
+## Suburb / Area Pages
+- [Hairdresser Melton South](https://www.hsplace.com.au/areas/melton-south): 5-minute drive from postcode 3338 estates.
+- [Hairdresser Melton West](https://www.hsplace.com.au/areas/melton-west): 5 minutes from Coburns Rd / Westmelton.
+- [Hairdresser Brookfield](https://www.hsplace.com.au/areas/brookfield): Family-friendly salon, 10 minutes from Brookfield Dr.
+- [Hairdresser Kurunjang](https://www.hsplace.com.au/areas/kurunjang): 8 minutes south down High Street.
+- [Hairdresser Bacchus Marsh](https://www.hsplace.com.au/areas/bacchus-marsh): 15 minutes via Western Freeway.
+- [Hairdresser Caroline Springs](https://www.hsplace.com.au/areas/caroline-springs): 15-20 min — also serving Hillside and Taylors Hill.
 
 ## Social
 - Instagram: https://www.instagram.com/hsplacehairstudio

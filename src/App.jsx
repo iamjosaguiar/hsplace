@@ -11,8 +11,7 @@ import ContactPage from './pages/ContactPage'
 import HairExtensionsPage from './pages/services/HairExtensionsPage'
 import HairColourPage from './pages/services/HairColourPage'
 import CutStylingPage from './pages/services/CutStylingPage'
-import BacchusMarshPage from './pages/areas/BacchusMarshPage'
-import CarolineSpringsPage from './pages/areas/CarolineSpringsPage'
+import AreaPage from './pages/areas/AreaPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 function Layout() {
@@ -29,8 +28,7 @@ function Layout() {
           <Route path="/services/hair-extensions" element={<HairExtensionsPage />} />
           <Route path="/services/hair-colour" element={<HairColourPage />} />
           <Route path="/services/cut-styling" element={<CutStylingPage />} />
-          <Route path="/areas/bacchus-marsh" element={<BacchusMarshPage />} />
-          <Route path="/areas/caroline-springs" element={<CarolineSpringsPage />} />
+          <Route path="/areas/:slug" element={<AreaPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<NotFoundPage />} />

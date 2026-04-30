@@ -34,6 +34,8 @@
     { "source": "/areas/caroline-springs", "destination": "/index.html" },
     { "source": "/areas/melton-south", "destination": "/index.html" },
     { "source": "/areas/melton-west", "destination": "/index.html" },
+    { "source": "/areas/brookfield", "destination": "/index.html" },
+    { "source": "/areas/kurunjang", "destination": "/index.html" },
     { "source": "/gallery", "destination": "/index.html" },
     { "source": "/contact", "destination": "/index.html" }
   ],
