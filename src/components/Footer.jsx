@@ -72,7 +72,7 @@ export default function Footer() {
                   {link.label}
                 </Link>
               ))}
-              <a href="https://apps.kitomba.com/bookings/hsplace" target="_blank" rel="noopener noreferrer" className="font-sans text-sage-400 text-sm hover:text-sage-300 transition-colors duration-300">
+              <a href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true" target="_blank" rel="noopener noreferrer" className="font-sans text-sage-400 text-sm hover:text-sage-300 transition-colors duration-300">
                 Book Online
               </a>
             </div>

@@ -166,7 +166,7 @@ export const areas = {
       { q: "How far is H's Place from Melton West?", a: 'Around 5 minutes via Coburns Road or High Street. No freeway run, no paid parking, no time limits.' },
       { q: 'Can I bring my whole family?', a: 'Yes — we book combined family appointments regularly. Womens cuts, mens cuts and kids cuts can be scheduled together where chair availability allows.' },
       { q: 'Do you offer free colour consultations?', a: 'Yes — for any first-time colour or correction we offer a complimentary 15–20 minute consultation. Bring inspo photos on your phone.' },
-      { q: 'Are you open Saturdays for Melton West clients?', a: 'Yes — we are open Saturday 9am to 5pm. Saturdays book out fastest, so book ahead via Kitomba.' },
+      { q: 'Are you open Saturdays for Melton West clients?', a: 'Yes — we are open Saturday 9am to 5pm. Saturdays book out fastest, so book ahead via Fresha.' },
       { q: 'Do you take Afterpay?', a: 'Yes — Afterpay and Zip Pay are accepted on all services and extensions.' },
     ],
   },
@@ -207,7 +207,7 @@ export const areas = {
     faqs: [
       { q: "How far is H's Place from Brookfield?", a: 'Roughly a 10 minute drive depending on traffic. We are at 41 McKenzie St, Melton VIC 3337 with free off-street parking.' },
       { q: 'Do you do kids haircuts?', a: 'Yes — kids cuts from $30 including shampoo and finish. We schedule first-cuts and sensory-aware appointments at quieter times so the experience is calm.' },
-      { q: 'Can I book my child and myself at the same time?', a: 'Yes, when chair availability allows. Booking online via Kitomba shows real-time slots — pick adjacent times to do it together.' },
+      { q: 'Can I book my child and myself at the same time?', a: 'Yes, when chair availability allows. Booking online via Fresha shows real-time slots — pick adjacent times to do it together.' },
       { q: 'Do you do school formal and graduation hair?', a: 'Yes — formal styling is one of our most-booked October–November services. Brookfield families book trial runs 4–6 weeks ahead.' },
       { q: 'Are you open after school finishes?', a: 'Late nights Thursday and Friday until 9pm. Saturdays 9am–5pm. Quietest after-school slot tends to be Thursday around 4pm.' },
     ],

@@ -197,7 +197,7 @@ export default function HairExtensionsPage() {
 
           <div className="text-center mt-14">
             <a
-              href="https://apps.kitomba.com/bookings/hsplace"
+              href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary font-sans font-medium text-xs tracking-[0.12em] uppercase px-8 py-4 rounded-sm inline-block"

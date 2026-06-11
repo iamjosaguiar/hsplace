@@ -38,7 +38,7 @@ export default function NotFoundPage() {
               View Services
             </Link>
             <a
-              href="https://apps.kitomba.com/bookings/hsplace"
+              href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-white/20 hover:border-white/50 text-white/85 hover:text-white font-sans font-medium text-xs tracking-[0.12em] uppercase px-7 py-3.5 rounded-sm transition-colors"

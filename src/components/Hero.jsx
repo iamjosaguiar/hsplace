@@ -23,7 +23,7 @@ export default function Hero() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up" style={{ animationDelay: '1.3s' }}>
           <a
-            href="https://apps.kitomba.com/bookings/hsplace"
+            href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-white text-neutral-900 font-sans font-medium text-[13px] tracking-[0.1em] uppercase px-8 py-3.5 rounded-sm hover:bg-white/90 transition-all duration-300 hover:translate-y-[-1px] hover:shadow-lg"

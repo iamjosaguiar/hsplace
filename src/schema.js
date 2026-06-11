@@ -130,7 +130,7 @@ export const webSiteSchema = {
   "url": SITE,
   "potentialAction": {
     "@type": "ReserveAction",
-    "target": "https://apps.kitomba.com/bookings/hsplace",
+    "target": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true",
     "name": "Book Online"
   }
 }

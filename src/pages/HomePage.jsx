@@ -19,7 +19,7 @@ const homeFaqs = [
   },
   {
     q: 'Do you take walk-ins or do I need to book?',
-    a: "We accept walk-ins when we have availability, but appointments are strongly recommended — especially Thursdays, Fridays and Saturdays. The fastest way to lock in a slot is online via our Kitomba booking link.",
+    a: "We accept walk-ins when we have availability, but appointments are strongly recommended — especially Thursdays, Fridays and Saturdays. The fastest way to lock in a slot is online via our Fresha booking link.",
   },
   {
     q: 'What makes H\'s Place different?',
@@ -31,7 +31,7 @@ const homeFaqs = [
   },
   {
     q: "What's the best way to book?",
-    a: 'Online booking via Kitomba is fastest (24/7, real-time availability). For consultations or extensions inquiries call (03) 9746 9001 or message us via the contact page.',
+    a: 'Online booking via Fresha is fastest (24/7, real-time availability). For consultations or extensions inquiries call (03) 9746 9001 or message us via the contact page.',
   },
 ]
 

@@ -83,7 +83,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://apps.kitomba.com/bookings/hsplace"
+            href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true"
             target="_blank"
             rel="noopener noreferrer"
             className={`font-sans font-medium text-[13px] tracking-[0.06em] uppercase px-5 py-2 rounded-sm transition-all duration-300 ${
@@ -129,7 +129,7 @@ export default function Navbar() {
           </a>
         ))}
         <a
-          href="https://apps.kitomba.com/bookings/hsplace"
+          href="https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true"
           target="_blank"
           rel="noopener noreferrer"
           className="bg-white text-neutral-900 font-sans font-medium text-[13px] tracking-[0.06em] uppercase px-7 py-3 rounded-sm mt-4 hover:bg-white/90 transition-colors"

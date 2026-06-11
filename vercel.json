@@ -17,12 +17,12 @@
     { "source": "/hair-color/", "destination": "/services/hair-colour", "statusCode": 301 },
     { "source": "/hair-color", "destination": "/services/hair-colour", "statusCode": 301 },
 
-    { "source": "/appointments/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
-    { "source": "/appointments", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
-    { "source": "/book-online/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
-    { "source": "/book-online", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
-    { "source": "/book/", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 },
-    { "source": "/book", "destination": "https://apps.kitomba.com/bookings/hsplace", "statusCode": 301 }
+    { "source": "/appointments/", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 },
+    { "source": "/appointments", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 },
+    { "source": "/book-online/", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 },
+    { "source": "/book-online", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 },
+    { "source": "/book/", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 },
+    { "source": "/book", "destination": "https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/about", "destination": "/index.html" },
