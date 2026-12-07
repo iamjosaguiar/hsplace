@@ -1,0 +1,21 @@
+---
+import Breadcrumbs from './Breadcrumbs.astro'
+
+const { eyebrow, crumbs = [], intro } = Astro.props
+---
+
+<div class="hero-gradient pt-36 pb-20 relative">
+  <div class="relative z-10 max-w-3xl mx-auto px-6 text-center">
+    <div class="flex justify-center mb-6">
+      <Breadcrumbs crumbs={crumbs} light />
+    </div>
+    <p class="font-sans text-white/40 text-xs tracking-[0.2em] uppercase mb-4">{eyebrow}</p>
+    <h1 class="font-display text-5xl md:text-6xl text-white mb-3">
+      <slot name="title" />
+    </h1>
+    <div class="accent-line"></div>
+    {intro && (
+      <p class="font-sans text-white/40 max-w-md mx-auto mt-4 text-sm">{intro}</p>
+    )}
+  </div>
+</div>

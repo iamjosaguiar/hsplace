@@ -1,5 +1,7 @@
 node_modules
 dist
+.wrangler
+.astro
 .DS_Store
 ._*
 *.local

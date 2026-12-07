@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro'
+import PageHero from '../../components/PageHero.astro'
+import Services from '../../components/Services.astro'
+import Testimonials from '../../components/Testimonials.astro'
+import { breadcrumbSchema } from '../../schema.js'
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services' },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: 'Services', url: 'https://www.hsplace.com.au/services' },
+])
+const servicesPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: "Hair Services — H's Place Hair Studio Melton",
+  description: 'Professional hair services in Melton including cut & styling, hair colour, balayage, and hair extensions by Keune master colourists.',
+  url: 'https://www.hsplace.com.au/services',
+  mainEntity: { '@id': 'https://www.hsplace.com.au/#hairsalon' },
+}
+---
+
+<Base
+  seo={{
+    title: 'Hair Salon Services Melton — Cut, Colour, Balayage & Extensions',
+    description: "Professional hair services at H's Place Melton. Cut & styling, hair colour by Keune master colourists, balayage specialists, and premium hair extensions. Book online today.",
+    path: '/services',
+    schema: [servicesPageSchema, breadcrumbs],
+  }}
+>
+  <PageHero
+    eyebrow="What We Offer"
+    crumbs={crumbs}
+    intro="From precision cuts to stunning colour transformations, our team delivers exceptional results every time."
+  >
+    <Fragment slot="title">Our <span class="italic text-sage-300">Services</span></Fragment>
+  </PageHero>
+  <Services />
+
+  <section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-3">Explore in detail</p>
+        <h2 class="font-display text-3xl md:text-4xl text-neutral-900">Service guides</h2>
+        <div class="accent-line"></div>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <a href="/services/hair-extensions" class="bg-neutral-50 hover:bg-neutral-100 transition-colors p-6 rounded-sm text-center">
+          <p class="font-display text-xl text-neutral-900">Hair Extensions</p>
+          <p class="font-sans text-xs tracking-[0.12em] uppercase text-sage-600 mt-2">Read more →</p>
+        </a>
+        <a href="/services/hair-colour" class="bg-neutral-50 hover:bg-neutral-100 transition-colors p-6 rounded-sm text-center">
+          <p class="font-display text-xl text-neutral-900">Hair Colour</p>
+          <p class="font-sans text-xs tracking-[0.12em] uppercase text-sage-600 mt-2">Read more →</p>
+        </a>
+        <a href="/services/cut-styling" class="bg-neutral-50 hover:bg-neutral-100 transition-colors p-6 rounded-sm text-center">
+          <p class="font-display text-xl text-neutral-900">Cut & Styling</p>
+          <p class="font-sans text-xs tracking-[0.12em] uppercase text-sage-600 mt-2">Read more →</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Testimonials />
+</Base>

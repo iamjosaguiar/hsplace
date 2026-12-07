@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    color: #171717;
+    background-color: #fafafa;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #d1d8ca;
+    color: #171717;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fafafa; }
+::-webkit-scrollbar-thumb { background: #d4d4d4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a3a3a3; }
+
+/* Accent line */
+.accent-line {
+  width: 48px;
+  height: 2px;
+  background: #8fa17f;
+  margin: 1.25rem auto;
+}
+.accent-line-left {
+  width: 48px;
+  height: 2px;
+  background: #8fa17f;
+  margin: 1.25rem 0;
+}
+
+/* Hero */
+.hero-gradient {
+  background: #171717;
+  position: relative;
+}
+.hero-gradient::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to top, #fafafa, transparent);
+  pointer-events: none;
+}
+
+/* Service card */
+.service-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  border-color: #b0bda5;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+}
+
+/* Gallery item */
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.gallery-item:hover {
+  transform: scale(1.02);
+}
+
+/* Form input */
+.form-input {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  transition: all 0.3s ease;
+}
+.form-input:focus {
+  outline: none;
+  border-color: #8fa17f;
+  box-shadow: 0 0 0 3px rgba(143, 161, 127, 0.12);
+}
+
+/* Primary button */
+.btn-primary {
+  display: inline-block;
+  background: #171717;
+  color: #fafafa;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary:hover {
+  background: #404040;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Outline button */
+.btn-outline {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid #171717;
+  color: #171717;
+  transition: all 0.3s ease;
+}
+.btn-outline:hover {
+  background: #171717;
+  color: #fafafa;
+  transform: translateY(-1px);
+}
+
+/* Hamburger */
+.hamburger-line { transition: all 0.3s ease; }
+.hamburger-open .hamburger-line:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger-open .hamburger-line:nth-child(2) { opacity: 0; }
+.hamburger-open .hamburger-line:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+/* Dark section */
+.dark-section {
+  background: #171717;
+}
+
+/* Gold line - keep as alias for accent-line in components */
+.gold-line { width: 48px; height: 2px; background: #8fa17f; margin: 1.25rem auto; }
+.gold-line-left { width: 48px; height: 2px; background: #8fa17f; margin: 1.25rem 0; }
+
+/* Navbar after scroll. Default classes are the transparent bar. */
+nav[data-nav].is-scrolled {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+nav[data-nav].is-scrolled .nav-logo {
+  filter: none;
+}
+nav[data-nav].is-scrolled a.nav-link {
+  color: #525252;
+}
+nav[data-nav].is-scrolled a.nav-link:hover {
+  color: #171717;
+}
+nav[data-nav].is-scrolled a.nav-link.is-active {
+  color: #5b6c4f;
+}
+nav[data-nav].is-scrolled a.nav-link::after {
+  background: #738764;
+}
+nav[data-nav].is-scrolled a.nav-book {
+  background: #171717;
+  color: #fff;
+}
+nav[data-nav].is-scrolled a.nav-book:hover {
+  background: #404040;
+}
+nav[data-nav].is-scrolled:not(.is-open) .hamburger-line {
+  background: #171717;
+}
+nav[data-nav].is-open [data-nav-menu] {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* FAQ accordion. First item is open in the HTML. */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease-out, padding-bottom 0.3s ease-out;
+}
+.faq-item[data-open="true"] .faq-panel {
+  grid-template-rows: 1fr;
+  padding-bottom: 1.5rem;
+}
+.faq-panel-inner { overflow: hidden; }
+.faq-item[data-open="true"] .faq-icon {
+  transform: rotate(45deg);
+  border-color: #738764;
+  color: #5b6c4f;
+}

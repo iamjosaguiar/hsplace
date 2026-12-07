@@ -1,0 +1,19 @@
+{
+  // H's Place Hair Studio (www.hsplace.com.au).
+  // Astro writes static HTML to ./dist. Workers Static Assets serves that
+  // directory. There is no Worker script: the site has no /api routes.
+  // Unknown paths use the built 404 page (HTTP 404).
+  // Legacy 301s live in public/_redirects. Cache and content-type rules
+  // from vercel.json live in public/_headers.
+  // No account_id here. Deploy with the account you are logged into.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hsplace",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

@@ -1,0 +1,26 @@
+# 301s copied from vercel.json.
+# Real pages are files in dist. Unknown paths use the 404 page.
+
+/about/ /about 301
+/gallery/ /gallery 301
+/gallery-2/ /gallery 301
+/gallery-2 /gallery 301
+/contact/ /contact 301
+/services/ /services 301
+
+/cut-styling-services/ /services/cut-styling 301
+/cut-styling-services /services/cut-styling 301
+/hair-extensions/ /services/hair-extensions 301
+/hair-extensions /services/hair-extensions 301
+/services/hair-extensions/ /services/hair-extensions 301
+/hair-colour/ /services/hair-colour 301
+/hair-colour /services/hair-colour 301
+/hair-color/ /services/hair-colour 301
+/hair-color /services/hair-colour 301
+
+/appointments/ https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+/appointments https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+/book-online/ https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+/book-online https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+/book/ https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+/book https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301

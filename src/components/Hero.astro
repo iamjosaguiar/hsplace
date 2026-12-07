@@ -1,0 +1,47 @@
+---
+import { BOOKING_URL } from '../data/booking.js'
+---
+
+<section id="home" class="hero-gradient min-h-[100svh] flex items-center justify-center relative overflow-hidden">
+  <div class="relative z-10 text-center px-6 max-w-2xl mx-auto pt-24 pb-20">
+    <p class="font-sans text-white/40 text-[11px] tracking-[0.3em] uppercase mb-8">
+      Est. 2004 &mdash; Melton, Victoria
+    </p>
+
+    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl text-white font-normal leading-[1.15] mb-5">
+      Blonde &amp; Balayage<br />
+      <span class="italic text-sage-300">Specialists</span>
+    </h1>
+
+    <div class="accent-line"></div>
+
+    <p class="font-sans text-white/50 text-[15px] leading-relaxed max-w-lg mx-auto mt-6 mb-12">
+      We are known for our seamless colour blends and those gorgeous bright blondes, but our skills don't stop there. A place you can relax and have 100% confidence with our highly trained team of Keune master colourists and advanced cutting specialists. We love making your hair dreams come true.
+    </p>
+
+    <p class="font-sans text-white/30 text-sm italic mb-10">
+      So what are you waiting for?
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href={BOOKING_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-white text-neutral-900 font-sans font-medium text-[13px] tracking-[0.1em] uppercase px-8 py-3.5 rounded-sm hover:bg-white/90 transition-all duration-300 hover:translate-y-[-1px] hover:shadow-lg"
+      >
+        Book Appointment
+      </a>
+      <a
+        href="tel:0397469001"
+        class="text-white/40 font-sans text-[13px] tracking-[0.1em] uppercase hover:text-white transition-colors duration-300"
+      >
+        (03) 9746 9001
+      </a>
+    </div>
+  </div>
+
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2">
+    <div class="w-[1px] h-8 bg-gradient-to-b from-white/20 to-transparent mx-auto"></div>
+  </div>
+</section>

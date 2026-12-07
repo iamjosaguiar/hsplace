@@ -1,0 +1,101 @@
+---
+import Base from '../../layouts/Base.astro'
+import ServicePageLayout from '../../components/ServicePageLayout.astro'
+import FAQ from '../../components/FAQ.astro'
+import Testimonials from '../../components/Testimonials.astro'
+import { breadcrumbSchema, faqSchema } from '../../schema.js'
+import { areas } from '../../data/areas.js'
+import { italicParts } from '../../lib/italic.js'
+import { BOOKING_URL } from '../../data/booking.js'
+
+export function getStaticPaths() {
+  return Object.keys(areas).map((slug) => ({
+    params: { slug },
+    props: { slug },
+  }))
+}
+
+const { slug } = Astro.props
+const data = areas[slug]
+const path = `/areas/${slug}`
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: data.suburb, href: path },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: data.suburb, url: `https://www.hsplace.com.au${path}` },
+])
+const whyParts = italicParts(data.whyHeading, data.whyItalic)
+---
+
+<Base
+  seo={{
+    title: data.title,
+    description: data.description,
+    path,
+    schema: [breadcrumbs, faqSchema(data.faqs)],
+  }}
+>
+  <ServicePageLayout
+    eyebrow={data.eyebrow}
+    title={data.hero}
+    italicWord={data.italicWord}
+    intro={data.intro}
+    crumbs={crumbs}
+  >
+    <section class="py-20 md:py-28 bg-neutral-50">
+      <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-4">{data.whyEyebrow}</p>
+          <h2 class="font-display text-3xl md:text-4xl text-neutral-900 mb-4">
+            {whyParts.map((part) => part.italic ? <span class="italic">{part.text}</span> : part.text)}
+          </h2>
+          <div class="accent-line-left"></div>
+          {data.whyBody.map((paragraph, i) => (
+            <p class:list={['font-sans text-neutral-500 leading-relaxed', i === 0 ? 'mt-5 mb-4' : '']}>{paragraph}</p>
+          ))}
+        </div>
+        <ul class="bg-white rounded-sm border border-neutral-100 p-7 space-y-4">
+          {data.info.map(([label, value]) => (
+            <li class="flex flex-col gap-1 pb-3 border-b border-neutral-100 last:border-b-0 last:pb-0">
+              <span class="font-sans text-xs tracking-[0.12em] uppercase text-sage-600">{label}</span>
+              <span class="font-sans text-neutral-700 text-[15px]">{value}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="text-center mb-14">
+          <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-4">
+            Popular with our {data.suburb} clients
+          </p>
+          <h2 class="font-display text-3xl md:text-4xl text-neutral-900 mb-3">Most-booked services</h2>
+          <div class="accent-line"></div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          {data.services.map((service) => (
+            <article class="bg-neutral-50 rounded-sm p-7">
+              <h3 class="font-display text-xl text-neutral-900 mb-3">{service.title}</h3>
+              <p class="font-sans text-neutral-500 leading-relaxed text-sm mb-4">{service.body}</p>
+              <a href={service.href} class="font-sans text-xs tracking-[0.12em] uppercase text-neutral-900 hover:text-sage-600 inline-flex items-center gap-2">
+                Learn more
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+              </a>
+            </article>
+          ))}
+        </div>
+        <div class="text-center mt-12">
+          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" class="btn-primary font-sans font-medium text-xs tracking-[0.12em] uppercase px-8 py-4 rounded-sm inline-block">
+            Book a {data.suburb} Appointment
+          </a>
+        </div>
+      </div>
+    </section>
+    <FAQ items={data.faqs} eyebrow={data.faqEyebrow} heading={data.faqHeading} />
+    <Testimonials />
+  </ServicePageLayout>
+</Base>

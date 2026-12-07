@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro'
+import PageHero from '../components/PageHero.astro'
+import Contact from '../components/Contact.astro'
+import { contactPageSchema, breadcrumbSchema } from '../schema.js'
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Contact', href: '/contact' },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: 'Contact', url: 'https://www.hsplace.com.au/contact' },
+])
+---
+
+<Base
+  seo={{
+    title: "Contact H's Place Hair Studio — 41 McKenzie St, Melton VIC",
+    description: "Contact H's Place Hair Studio at 41 McKenzie St, Melton VIC 3337. Call (03) 9746 9001 or book online. Open Mon-Sat with late nights Thursday & Friday.",
+    path: '/contact',
+    schema: [contactPageSchema, breadcrumbs],
+  }}
+>
+  <PageHero eyebrow="Get In Touch" crumbs={crumbs}>
+    <Fragment slot="title">Contact <span class="italic text-sage-300">Us</span></Fragment>
+  </PageHero>
+  <Contact />
+</Base>

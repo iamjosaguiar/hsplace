@@ -1,0 +1,48 @@
+---
+const {
+  items = [],
+  eyebrow = 'Frequently Asked',
+  heading = 'Common Questions',
+  subheading,
+} = Astro.props
+---
+
+{items.length > 0 && (
+  <section class="py-20 md:py-28 bg-white" data-faq>
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-4">{eyebrow}</p>
+        <h2 class="font-display text-4xl md:text-5xl text-neutral-900 mb-3">{heading}</h2>
+        <div class="accent-line"></div>
+        {subheading && (
+          <p class="font-sans text-neutral-500 max-w-xl mx-auto mt-5 text-sm leading-relaxed">{subheading}</p>
+        )}
+      </div>
+
+      <ul class="space-y-3">
+        {items.map((item, i) => (
+          <li class="faq-item border-b border-neutral-200 last:border-b-0" data-faq-item data-open={i === 0 ? 'true' : 'false'}>
+            <button
+              type="button"
+              class="w-full flex items-start justify-between gap-6 py-5 text-left group"
+              aria-expanded={i === 0 ? 'true' : 'false'}
+            >
+              <span class="font-display text-lg md:text-xl text-neutral-900 leading-snug pr-2">{item.q}</span>
+              <span class="faq-icon shrink-0 w-6 h-6 rounded-full border border-neutral-300 flex items-center justify-center text-neutral-500 group-hover:border-sage-500 group-hover:text-sage-600 transition-all duration-300" aria-hidden="true">
+                <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <line x1="6" y1="2" x2="6" y2="10" />
+                  <line x1="2" y1="6" x2="10" y2="6" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p class="font-sans text-neutral-500 leading-relaxed text-[15px]">{item.a}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
