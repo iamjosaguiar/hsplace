@@ -1,7 +1,7 @@
 // Build-time checks for dist HTML.
 // Fails when a title repeats the studio name, repeats a long phrase,
 // or runs past the length cap. Also checks home-only review schema,
-// and rejects em dashes and en dashes in built HTML, llms.txt and robots.txt.
+// and rejects em dashes and en dashes in built HTML, sitemap.xml, llms.txt and robots.txt.
 
 import { execFileSync } from 'node:child_process'
 import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises'
@@ -226,7 +226,7 @@ for (const file of files.sort()) {
   checkDashes(rel, html)
 }
 
-for (const name of ['llms.txt', 'robots.txt']) {
+for (const name of ['llms.txt', 'robots.txt', 'sitemap.xml']) {
   const full = path.join(DIST, name)
   let text
   try {
