@@ -1,6 +1,7 @@
 // Build-time checks for dist HTML.
 // Fails when a title repeats the studio name, repeats a long phrase,
-// or runs past the length cap. Also checks home-only review schema.
+// or runs past the length cap. Also checks home-only review schema,
+// and rejects em dashes and en dashes in built HTML, llms.txt and robots.txt.
 
 import { execFileSync } from 'node:child_process'
 import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises'
@@ -72,6 +73,16 @@ async function htmlFiles(dir) {
 function attr(html, pattern) {
   const match = html.match(pattern)
   return match ? decodeHtml(match[1]).trim() : null
+}
+
+const DASH_CHARS = /[\u2014\u2013]/
+const DASH_ENTITIES = /&mdash;|&ndash;/i
+
+function checkDashes(rel, text) {
+  const decoded = decodeHtml(text)
+  if (DASH_CHARS.test(text) || DASH_CHARS.test(decoded) || DASH_ENTITIES.test(text)) {
+    fail(`${rel}: contains an em dash or en dash`)
+  }
 }
 
 function checkTitle(rel, html) {
@@ -212,6 +223,19 @@ for (const file of files.sort()) {
   if (rel === 'index.html') sawHome = true
   checkTitle(rel, html)
   checkSchema(rel, html, expected)
+  checkDashes(rel, html)
+}
+
+for (const name of ['llms.txt', 'robots.txt']) {
+  const full = path.join(DIST, name)
+  let text
+  try {
+    text = await readFile(full, 'utf8')
+  } catch (error) {
+    fail(`${name}: missing from dist (${error.message})`)
+    continue
+  }
+  checkDashes(name, text)
 }
 
 if (!sawHome) fail('dist/index.html is missing')

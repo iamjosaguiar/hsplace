@@ -192,7 +192,7 @@ export const imageGallerySchema = {
   "@context": "https://schema.org",
   "@type": "ImageGallery",
   "name": "H's Place Hair Studio Gallery",
-  "description": "Hair transformations by H's Place Hair Studio in Melton — balayage, blonde specialist, colour, cutting and extensions.",
+  "description": "Hair transformations by H's Place Hair Studio in Melton: balayage, blonde specialist, colour, cutting and extensions.",
   "url": `${SITE}/gallery`,
   "about": { "@id": `${SITE}/#hairsalon` }
 }

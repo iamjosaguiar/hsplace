@@ -5,19 +5,19 @@ export const homeFaqs = [
   },
   {
     q: 'What are your opening hours?',
-    a: 'Monday–Wednesday 9:00am–5:30pm, Thursday & Friday 9:00am–9:00pm (late nights), Saturday 9:00am–5:00pm. Closed Sundays.',
+    a: 'Monday to Wednesday 9:00am to 5:30pm, Thursday & Friday 9:00am to 9:00pm (late nights), Saturday 9:00am to 5:00pm. Closed Sundays.',
   },
   {
     q: 'Do you take walk-ins or do I need to book?',
-    a: "We accept walk-ins when we have availability, but appointments are strongly recommended — especially Thursdays, Fridays and Saturdays. The fastest way to lock in a slot is online via our Fresha booking link.",
+    a: "We accept walk-ins when we have availability, but appointments are strongly recommended, especially Thursdays, Fridays and Saturdays. The fastest way to lock in a slot is online via our Fresha booking link.",
   },
   {
     q: 'What makes H\'s Place different?',
-    a: "We've been Melton's blonde and balayage specialists since 2004. Our team are Keune master colourists, every lift service is Olaplex protected, and we run honest consultations — we'll tell you when something needs to be staged across multiple sessions to protect your hair.",
+    a: "We've been Melton's blonde and balayage specialists since 2004. Our team are Keune master colourists, every lift service is Olaplex protected, and we run honest consultations: we'll tell you when something needs to be staged across multiple sessions to protect your hair.",
   },
   {
     q: 'Do you accept Afterpay or Zip Pay?',
-    a: 'Yes — Afterpay and Zip Pay are both accepted on all services and hair extensions. Bring your phone with the app installed.',
+    a: 'Yes, Afterpay and Zip Pay are both accepted on all services and hair extensions. Bring your phone with the app installed.',
   },
   {
     q: "What's the best way to book?",

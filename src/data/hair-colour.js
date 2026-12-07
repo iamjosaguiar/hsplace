@@ -2,7 +2,7 @@ export const treatments = [
   {
     name: 'Balayage',
     summary: 'Hand-painted, lived-in colour. Brighter ends, softer roots, no harsh regrowth line.',
-    detail: 'Our signature service. Designed to grow out beautifully — most clients only need a refresh every 12–16 weeks.',
+    detail: 'Our signature service. Designed to grow out beautifully. Most clients only need a refresh every 12 to 16 weeks.',
   },
   {
     name: 'Foils & Highlights',
@@ -12,7 +12,7 @@ export const treatments = [
   {
     name: 'Blonde Specialist',
     summary: 'Cool blondes, warm honey, baby-light, icy. We are blonding specialists at heart.',
-    detail: "Olaplex protected. Clean, even, never brassy. Bring your inspo pics — we'll tell you honestly what is achievable in one session.",
+    detail: "Olaplex protected. Clean, even, never brassy. Bring your inspo pics. We'll tell you honestly what is achievable in one session.",
   },
   {
     name: 'Toning & Glossing',
@@ -34,15 +34,15 @@ export const treatments = [
 export const faqItems = [
   {
     q: 'How much does balayage cost in Melton?',
-    a: "Balayage at H's Place starts from $220 for partial and $290+ for full balayage with toner, gloss and blow-wave. Long or thick hair carries a small additional charge — your stylist will quote you in person before any colour is mixed.",
+    a: "Balayage at H's Place starts from $220 for partial and $290+ for full balayage with toner, gloss and blow-wave. Long or thick hair carries a small additional charge. Your stylist will quote you in person before any colour is mixed.",
   },
   {
     q: 'How long does a colour appointment take?',
-    a: 'Plan for 2–3 hours for foils or balayage including the toner, treatment and blow-wave. Colour corrections can take 4–6 hours and are sometimes split across two sessions to protect the hair.',
+    a: 'Plan for 2 to 3 hours for foils or balayage including the toner, treatment and blow-wave. Colour corrections can take 4 to 6 hours and are sometimes split across two sessions to protect the hair.',
   },
   {
     q: 'Do you offer free consultations?',
-    a: "Yes — for any first-time colour or correction we offer a complimentary 15–20 minute in-salon consultation. Bring inspo photos on your phone. We'll honestly assess what is achievable in one visit and what may need to be staged.",
+    a: "Yes, for any first-time colour or correction we offer a complimentary 15 to 20 minute in-salon consultation. Bring inspo photos on your phone. We'll honestly assess what is achievable in one visit and what may need to be staged.",
   },
   {
     q: 'Are you Keune colourists?',
@@ -50,7 +50,7 @@ export const faqItems = [
   },
   {
     q: 'Can I go from dark to blonde in one session?',
-    a: 'Sometimes — it depends on your starting colour, hair history and condition. For most clients lifting from a level 4 or darker we recommend a staged approach over 2–3 sessions to keep the hair healthy. Honest expectation-setting is part of every consultation.',
+    a: 'Sometimes. It depends on your starting colour, hair history and condition. For most clients lifting from a level 4 or darker we recommend a staged approach over 2 to 3 sessions to keep the hair healthy. Honest expectation-setting is part of every consultation.',
   },
   {
     q: 'Do you cover greys?',
@@ -58,6 +58,6 @@ export const faqItems = [
   },
   {
     q: 'Is your colour vegan or ammonia-free?',
-    a: "We carry Keune So Pure (low-ammonia, vegan-friendly) and standard Keune permanent. Let your stylist know your preference at booking — we'll match you with the right line.",
+    a: "We carry Keune So Pure (low-ammonia, vegan-friendly) and standard Keune permanent. Let your stylist know your preference at booking. We'll match you with the right line.",
   },
 ]
