@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro'
+import ServicePageLayout from '../../components/ServicePageLayout.astro'
+import FAQ from '../../components/FAQ.astro'
+import Testimonials from '../../components/Testimonials.astro'
+import { breadcrumbSchema, faqSchema, serviceSchema } from '../../schema.js'
+import { treatments, faqItems } from '../../data/hair-colour.js'
+import { BOOKING_URL } from '../../data/booking.js'
+
+const points = [
+  'Olaplex bond protection on every lift service — non-negotiable.',
+  'Keune master colourist team with two decades of Melton experience.',
+  'Honest consultation: we will tell you if your goal needs more than one session.',
+  'Soft regrowth blends so you can stretch appointments to 12+ weeks.',
+  'Toner and gloss included with every full colour, not charged extra.',
+  'Free in-salon consultations for first-time and correction clients.',
+]
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services' },
+  { label: 'Hair Colour & Balayage', href: '/services/hair-colour' },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: 'Services', url: 'https://www.hsplace.com.au/services' },
+  { name: 'Hair Colour & Balayage', url: 'https://www.hsplace.com.au/services/hair-colour' },
+])
+const service = serviceSchema({
+  name: 'Hair Colour & Balayage',
+  description: 'Balayage, foils, blonde colouring and creative colour by Keune master colourists in Melton. Olaplex bond protection on every lift service.',
+  slug: 'hair-colour',
+  serviceType: 'Hair Colouring',
+})
+---
+
+<Base
+  seo={{
+    title: 'Hair Colour & Balayage Melton — Keune Master Colourists',
+    description: "Balayage, foils, blonde colour and creative colour by Keune master colourists at H's Place Hair Studio Melton. Olaplex protected. Free consultations for new clients.",
+    path: '/services/hair-colour',
+    schema: [service, breadcrumbs, faqSchema(faqItems)],
+  }}
+>
+  <ServicePageLayout
+    eyebrow="Hair Colour & Balayage in Melton"
+    title="Lived-in colour by Keune master colourists."
+    italicWord="Keune master colourists."
+    intro="Balayage, foils, blonde and creative colour. Two decades of colour work, Olaplex bond protection on every lift service, and an honest consultation before any colour is mixed."
+    crumbs={crumbs}
+  >
+    <section class="py-20 md:py-28 bg-neutral-50">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-2xl mb-14">
+          <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-4">What we colour</p>
+          <h2 class="font-display text-3xl md:text-4xl text-neutral-900 mb-4">
+            Every shade from <span class="italic">subtle to statement</span>
+          </h2>
+          <p class="font-sans text-neutral-500 leading-relaxed">
+            Whether you want a soft refresh, a clean blonde or a complete colour reset, we will tell you honestly what is achievable in one session — and what is worth staging for the health of your hair.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5">
+          {treatments.map((t) => (
+            <article class="bg-white p-7 rounded-sm border border-neutral-100">
+              <h3 class="font-display text-xl text-neutral-900 mb-2">{t.name}</h3>
+              <p class="font-sans text-sage-700 text-sm mb-3">{t.summary}</p>
+              <p class="font-sans text-neutral-500 text-sm leading-relaxed">{t.detail}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+          <div>
+            <p class="font-sans text-sage-600 text-xs tracking-[0.2em] uppercase mb-4">The colour difference</p>
+            <h2 class="font-display text-3xl md:text-4xl text-neutral-900 mb-4">
+              Why our colour <span class="italic">grows out properly</span>
+            </h2>
+            <div class="accent-line-left"></div>
+            <p class="font-sans text-neutral-500 leading-relaxed mt-5">
+              Most clients tell us the same thing about their last salon: the colour looked good for the first three weeks, then it went brassy or blocky. We design colour around the way it grows out — and around your real-life appointment cadence.
+            </p>
+          </div>
+          <ul class="space-y-4">
+            {points.map((point) => (
+              <li class="flex gap-3 items-start">
+                <span class="shrink-0 w-1.5 h-1.5 rounded-full bg-sage-500 mt-2.5"></span>
+                <span class="font-sans text-neutral-600 leading-relaxed">{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="text-center mt-14">
+          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" class="btn-primary font-sans font-medium text-xs tracking-[0.12em] uppercase px-8 py-4 rounded-sm inline-block">Book a Colour Appointment</a>
+        </div>
+      </div>
+    </section>
+    <FAQ items={faqItems} eyebrow="Hair Colour FAQ" heading="Common colour questions" subheading="The questions we hear most often during consultations." />
+    <Testimonials />
+  </ServicePageLayout>
+</Base>

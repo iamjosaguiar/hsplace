@@ -1,0 +1,47 @@
+---
+import '../styles/global.css'
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import Seo from '../components/Seo.astro'
+import { localBusinessSchema, webSiteSchema } from '../schema.js'
+
+const {
+  seo,
+  robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  notFound = false,
+} = Astro.props
+---
+
+<!DOCTYPE html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a1a1a" />
+    <meta name="keywords" content="hair salon melton, hairdresser melton, balayage melton, blonde specialist melton, hair extensions melton, keune colourist melton, hair colour melton, best hairdresser melton, hair studio melton vic, balayage specialist near me, hair salon near me melton" />
+    <meta name="geo.region" content="AU-VIC" />
+    <meta name="geo.placename" content="Melton" />
+    <meta name="geo.position" content="-37.6839;144.5800" />
+    <meta name="ICBM" content="-37.6839, 144.5800" />
+    <meta name="robots" content={robots} />
+    {notFound && <meta name="prerender-status-code" content="404" />}
+    <Seo {...seo} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400;1,9..40,500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(webSiteSchema)} />
+  </head>
+  <body>
+    <Navbar />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../scripts/ui.js'
+    </script>
+  </body>
+</html>

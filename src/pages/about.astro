@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro'
+import PageHero from '../components/PageHero.astro'
+import About from '../components/About.astro'
+import Services from '../components/Services.astro'
+import Testimonials from '../components/Testimonials.astro'
+import { aboutPageSchema, breadcrumbSchema } from '../schema.js'
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: 'About', url: 'https://www.hsplace.com.au/about' },
+])
+---
+
+<Base
+  seo={{
+    title: "About H's Place — Melton's Award-Winning Hair Salon Since 2004",
+    description: "H's Place Hair Studio has been Melton's most sought-after hair salon since 2004. Our Keune master colourists and advanced cutting specialists are dedicated to making your hair dreams come true.",
+    path: '/about',
+    schema: [aboutPageSchema, breadcrumbs],
+  }}
+>
+  <PageHero eyebrow="Our Story" crumbs={crumbs}>
+    <Fragment slot="title">About <span class="italic text-sage-300">H's Place</span></Fragment>
+  </PageHero>
+  <About />
+  <Services />
+  <Testimonials />
+</Base>

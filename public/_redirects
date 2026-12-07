@@ -1,5 +1,5 @@
-# 301s copied from vercel.json. React Router paths are not listed:
-# not_found_handling = single-page-application serves index.html for them.
+# 301s copied from vercel.json.
+# Real pages are files in dist. Unknown paths use the 404 page.
 
 /about/ /about 301
 /gallery/ /gallery 301

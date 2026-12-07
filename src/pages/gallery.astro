@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro'
+import PageHero from '../components/PageHero.astro'
+import Gallery from '../components/Gallery.astro'
+import { imageGallerySchema, breadcrumbSchema } from '../schema.js'
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Gallery', href: '/gallery' },
+]
+const breadcrumbs = breadcrumbSchema([
+  { name: 'Home', url: 'https://www.hsplace.com.au/' },
+  { name: 'Gallery', url: 'https://www.hsplace.com.au/gallery' },
+])
+---
+
+<Base
+  seo={{
+    title: "Gallery — Hair Transformations by Melton's Best Colourists",
+    description: "Browse stunning hair transformations by H's Place Hair Studio in Melton. Balayage, blonde specialist, creative colour, precision cuts and hair extensions by our award-winning team.",
+    path: '/gallery',
+    schema: [imageGallerySchema, breadcrumbs],
+  }}
+>
+  <PageHero eyebrow="Our Work" crumbs={crumbs} intro="Every transformation tells a story. Here's a showcase of our artistry.">
+    <Fragment slot="title">The <span class="italic text-sage-300">Gallery</span></Fragment>
+  </PageHero>
+  <Gallery />
+</Base>

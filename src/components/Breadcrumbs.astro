@@ -1,0 +1,32 @@
+---
+const { crumbs = [], light = false } = Astro.props
+---
+
+{crumbs.length > 0 && (
+  <nav aria-label="Breadcrumb" class={light ? 'text-white/60' : 'text-neutral-500'}>
+    <ol class="flex flex-wrap items-center gap-1.5 text-xs tracking-[0.05em] font-sans">
+      {crumbs.map((crumb, i) => {
+        const isLast = i === crumbs.length - 1
+        return (
+          <li class="flex items-center gap-1.5">
+            {isLast ? (
+              <span aria-current="page" class={light ? 'text-white' : 'text-neutral-900'}>
+                {crumb.label}
+              </span>
+            ) : (
+              <>
+                <a
+                  href={crumb.href}
+                  class={`transition-colors duration-200 ${light ? 'hover:text-white' : 'hover:text-neutral-900'}`}
+                >
+                  {crumb.label}
+                </a>
+                <span aria-hidden="true" class="opacity-40">/</span>
+              </>
+            )}
+          </li>
+        )
+      })}
+    </ol>
+  </nav>
+)}

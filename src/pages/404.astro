@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro'
+import { BOOKING_URL } from '../data/booking.js'
+---
+
+<Base
+  notFound
+  robots="noindex, follow"
+  seo={{
+    title: "Page Not Found | H's Place Hair Studio Melton",
+    description: "The page you are looking for cannot be found. Visit H's Place Hair Studio Melton — Melton's award-winning hair salon since 2004.",
+    path: '/',
+  }}
+>
+  <section class="min-h-screen bg-neutral-900 text-white flex items-center justify-center px-6 py-20">
+    <div class="max-w-2xl text-center">
+      <p class="font-sans text-white/40 text-xs tracking-[0.2em] uppercase mb-4">
+        404 · Page Not Found
+      </p>
+      <h1 class="font-display text-5xl md:text-7xl mb-4 leading-tight">
+        Looks like this page <span class="italic text-sage-300">doesn't exist</span>
+      </h1>
+      <div class="accent-line"></div>
+      <p class="font-sans text-white/55 leading-relaxed mt-6 mb-10 max-w-lg mx-auto">
+        The page you're looking for may have moved, been renamed, or is no longer available. Let's get you back on track.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a href="/" class="bg-white text-neutral-900 hover:bg-white/90 font-sans font-medium text-xs tracking-[0.12em] uppercase px-7 py-3.5 rounded-sm transition-colors">Return Home</a>
+        <a href="/services" class="border border-white/20 hover:border-white/50 text-white/85 hover:text-white font-sans font-medium text-xs tracking-[0.12em] uppercase px-7 py-3.5 rounded-sm transition-colors">View Services</a>
+        <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" class="border border-white/20 hover:border-white/50 text-white/85 hover:text-white font-sans font-medium text-xs tracking-[0.12em] uppercase px-7 py-3.5 rounded-sm transition-colors">Book Online</a>
+      </div>
+      <p class="font-sans text-white/35 text-xs mt-12">
+        41 McKenzie St, Melton VIC 3337 ·{' '}
+        <a href="tel:0397469001" class="hover:text-white transition-colors border-b border-white/20">(03) 9746 9001</a>
+      </p>
+    </div>
+  </section>
+</Base>
