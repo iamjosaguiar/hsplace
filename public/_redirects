@@ -24,3 +24,9 @@
 /book-online https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
 /book/ https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
 /book https://www.fresha.com/a/hs-place-hair-studio-melbourne-41-mckenzie-street-t25aszmx/booking?menu=true 301
+
+# Workers html_handling redirects trailing slashes with 307. This dynamic
+# rule runs after the static legacy rules above and sends any leftover
+# trailing-slash URL to the same path without the slash, as a 301.
+# "/" does not match, so the homepage stays a 200.
+/*/ /:splat 301

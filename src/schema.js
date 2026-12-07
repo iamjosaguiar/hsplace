@@ -102,7 +102,13 @@ export const localBusinessSchema = {
         "description": "Premium hair extension services with a range of application methods."
       }
     }
-  ],
+  ]
+}
+
+// Review markup from the old Vite homepage (HomePage passed localBusinessSchema).
+// Other pages keep the HairSalon block without these fields.
+export const homeLocalBusinessSchema = {
+  ...localBusinessSchema,
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
