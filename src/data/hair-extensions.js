@@ -3,21 +3,21 @@ export const methods = [
     name: 'Tape-In Extensions',
     summary: 'Lightweight wefts pre-bonded with medical-grade tape. Discreet, fast to apply, and gentle on natural hair.',
     suits: 'Fine to medium hair, clients wanting volume without commitment.',
-    longevity: '6–8 weeks per move-up · 8–12 months per set with care',
-    upkeep: 'Move-up every 6–8 weeks',
+    longevity: '6 to 8 weeks per move-up · 8 to 12 months per set with care',
+    upkeep: 'Move-up every 6 to 8 weeks',
   },
   {
     name: 'Hand-Tied & Beaded Wefts',
     summary: 'Custom-fitted wefts sewn or beaded onto a row of micro-beads. The most natural-looking method for thick, full coverage.',
     suits: 'Medium to thick hair, clients chasing seamless length and density.',
-    longevity: '8–10 weeks per move-up · 10–14 months per set with care',
-    upkeep: 'Move-up every 8–10 weeks',
+    longevity: '8 to 10 weeks per move-up · 10 to 14 months per set with care',
+    upkeep: 'Move-up every 8 to 10 weeks',
   },
   {
     name: 'K-Tip / Keratin Bonds',
     summary: 'Individual keratin-bonded strands for ultra-targeted placement. Brilliant for fringe, face-framing pieces and hairlines.',
     suits: 'Most hair types, clients who want individual strand-by-strand placement.',
-    longevity: '3–4 months per set',
+    longevity: '3 to 4 months per set',
     upkeep: 'Removal and reinstall at end of cycle',
   },
 ]
@@ -37,15 +37,15 @@ export const faqItems = [
   },
   {
     q: 'How long do hair extensions last?',
-    a: 'With proper home care: tape-in hair lasts around 8–12 months, hand-tied wefts 10–14 months and K-tips around 3–4 months per set. Move-up appointments (where we shift the wefts back up to the root) extend the life of the hair between full reinstalls.',
+    a: 'With proper home care: tape-in hair lasts around 8 to 12 months, hand-tied wefts 10 to 14 months and K-tips around 3 to 4 months per set. Move-up appointments (where we shift the wefts back up to the root) extend the life of the hair between full reinstalls.',
   },
   {
     q: 'Will extensions damage my hair?',
-    a: 'When fitted and removed correctly, no. We use sulphate-free aftercare, gentle removal solvents and never overload your natural hair density. Damage almost always comes from cheap installs, over-tight beads or skipped move-ups — none of which we do.',
+    a: 'When fitted and removed correctly, no. We use sulphate-free aftercare, gentle removal solvents and never overload your natural hair density. Damage almost always comes from cheap installs, over-tight beads or skipped move-ups: none of which we do.',
   },
   {
     q: 'Do I need a consultation first?',
-    a: 'Yes — for new sets, a complimentary 20-minute consultation is required so we can assess your hair, agree on length and density, colour-match, and order the right hair. Move-ups for existing clients can be booked directly online.',
+    a: 'Yes, for new sets, a complimentary 20-minute consultation is required so we can assess your hair, agree on length and density, colour-match, and order the right hair. Move-ups for existing clients can be booked directly online.',
   },
   {
     q: 'Do you offer Afterpay or Zip for hair extensions?',

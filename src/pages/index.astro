@@ -7,7 +7,7 @@ import Gallery from '../components/Gallery.astro'
 import Testimonials from '../components/Testimonials.astro'
 import FAQ from '../components/FAQ.astro'
 import Contact from '../components/Contact.astro'
-import { breadcrumbSchema, faqSchema } from '../schema.js'
+import { breadcrumbSchema, faqSchema, homeLocalBusinessSchema } from '../schema.js'
 import { homeFaqs } from '../data/home-faqs.js'
 
 const crumbs = breadcrumbSchema([
@@ -16,9 +16,10 @@ const crumbs = breadcrumbSchema([
 ---
 
 <Base
+  businessSchema={homeLocalBusinessSchema}
   seo={{
     title: "H's Place Hair Studio Melton | Blonde & Balayage Specialists Since 2004",
-    description: "H's Place Hair Studio — Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting & hair extensions at 41 McKenzie St, Melton VIC 3337. Book online today.",
+    description: "H's Place Hair Studio: Melton's award-winning blonde and balayage specialists since 2004. Keune master colourists, precision cutting & hair extensions at 41 McKenzie St, Melton VIC 3337. Book online today.",
     path: '/',
     schema: [crumbs, faqSchema(homeFaqs)],
   }}

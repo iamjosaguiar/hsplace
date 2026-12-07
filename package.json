@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/check-dist.mjs",
+    "test": "node scripts/check-dist.mjs",
     "preview": "astro preview",
     "preview:cf": "astro build && wrangler dev",
-    "deploy": "astro build && wrangler deploy",
+    "deploy": "npm run build && wrangler deploy",
     "indexnow": "node scripts/indexnow.mjs"
   },
   "devDependencies": {

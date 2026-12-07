@@ -25,3 +25,9 @@
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600
+
+# workers.dev only. Placeholders stop at each dot, so this matches
+# https://hsplace.josaguiar.workers.dev and not www.hsplace.com.au.
+# Static assets can set this header without a Worker script.
+https://:version.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex

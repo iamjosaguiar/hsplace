@@ -9,7 +9,12 @@ const {
   schema = [],
 } = Astro.props
 
-const fullTitle = path === '/' ? title : `${title} | ${SITE_NAME}`
+// The home page title already includes the studio name. Other titles
+// get one " | H's Place Hair Studio" suffix, unless that name is already
+// in the title. Melton South, Melton West, Kurunjang and Contact are
+// written that way, and a second suffix doubled the brand.
+const fullTitle =
+  path === '/' || title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
 const url = `${SITE_URL}${path === '/' ? '/' : path}`
 const ogImage = image || `${SITE_URL}/logo.png`
 const blocks = Array.isArray(schema) ? schema : [schema]

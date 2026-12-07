@@ -102,7 +102,13 @@ export const localBusinessSchema = {
         "description": "Premium hair extension services with a range of application methods."
       }
     }
-  ],
+  ]
+}
+
+// Review markup from the old Vite homepage (HomePage passed localBusinessSchema).
+// Other pages keep the HairSalon block without these fields.
+export const homeLocalBusinessSchema = {
+  ...localBusinessSchema,
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.8",
@@ -186,7 +192,7 @@ export const imageGallerySchema = {
   "@context": "https://schema.org",
   "@type": "ImageGallery",
   "name": "H's Place Hair Studio Gallery",
-  "description": "Hair transformations by H's Place Hair Studio in Melton — balayage, blonde specialist, colour, cutting and extensions.",
+  "description": "Hair transformations by H's Place Hair Studio in Melton: balayage, blonde specialist, colour, cutting and extensions.",
   "url": `${SITE}/gallery`,
   "about": { "@id": `${SITE}/#hairsalon` }
 }

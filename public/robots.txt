@@ -1,8 +1,8 @@
-# H's Place Hair Studio — robots.txt
+# H's Place Hair Studio: robots.txt
 # Canonical host: https://www.hsplace.com.au
 
 # ============================================================
-# Default — allow all standard crawlers
+# Default: allow all standard crawlers
 # ============================================================
 User-agent: *
 Allow: /

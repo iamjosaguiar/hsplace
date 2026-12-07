@@ -16,7 +16,7 @@ export const cutTypes = [
   },
   {
     name: 'Blow-Dry & Styling',
-    summary: 'Sleek, voluminous, beachy or curled — everyday or event-ready.',
+    summary: 'Sleek, voluminous, beachy or curled. Everyday or event-ready.',
     detail: 'Perfect mid-week refresh or pre-event glam. Add tongs or hot rollers for occasion styling.',
   },
   {
@@ -34,26 +34,26 @@ export const cutTypes = [
 export const faqItems = [
   {
     q: 'How much is a haircut at H\'s Place Melton?',
-    a: 'Womens cuts start from $65, restyle cuts from $85, mens cuts from $35 and kids cuts from $30. Long-hair surcharges may apply on dense or below-shoulder hair — your stylist will quote in person.',
+    a: 'Womens cuts start from $65, restyle cuts from $85, mens cuts from $35 and kids cuts from $30. Long-hair surcharges may apply on dense or below-shoulder hair. Your stylist will quote in person.',
   },
   {
     q: 'Do you offer walk-in haircuts?',
-    a: "We accept walk-ins when we have availability, but appointments are strongly recommended — especially Thursdays, Fridays and Saturdays. Online booking via Fresha is the fastest way to lock in a slot.",
+    a: "We accept walk-ins when we have availability, but appointments are strongly recommended, especially Thursdays, Fridays and Saturdays. Online booking via Fresha is the fastest way to lock in a slot.",
   },
   {
     q: 'How often should I get a haircut?',
-    a: 'Most clients book every 6–8 weeks for short cuts and 10–14 weeks for long hair. Bobs and pixies hold their shape best with a 4–6 week trim. We will recommend a cadence at your first appointment.',
+    a: 'Most clients book every 6 to 8 weeks for short cuts and 10 to 14 weeks for long hair. Bobs and pixies hold their shape best with a 4 to 6 week trim. We will recommend a cadence at your first appointment.',
   },
   {
     q: 'Can I bring inspo photos?',
-    a: 'Please do — photos help us understand the shape and finish you are after. We will give you an honest assessment of how it will translate to your hair type and face shape.',
+    a: 'Please do. Photos help us understand the shape and finish you are after. We will give you an honest assessment of how it will translate to your hair type and face shape.',
   },
   {
     q: 'Do you do bridal hair?',
-    a: 'Yes. We do bridal styling for the bride, bridal party and mother of the bride. Trials are recommended 4–6 weeks before the wedding. Get in touch via the contact page for bridal package pricing.',
+    a: 'Yes. We do bridal styling for the bride, bridal party and mother of the bride. Trials are recommended 4 to 6 weeks before the wedding. Get in touch via the contact page for bridal package pricing.',
   },
   {
     q: 'Do mens cuts include a wash?',
-    a: 'Yes — every cut at H\'s Place includes a shampoo, condition and scalp massage. Price-list inclusions are the same for womens, mens and kids cuts.',
+    a: 'Yes, every cut at H\'s Place includes a shampoo, condition and scalp massage. Price-list inclusions are the same for womens, mens and kids cuts.',
   },
 ]
