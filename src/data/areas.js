@@ -5,7 +5,7 @@ export const areas = {
   'bacchus-marsh': {
     suburb: 'Bacchus Marsh',
     region: 'Bacchus Marsh, VIC',
-    title: "Hairdresser Bacchus Marsh | Award-Winning Colour & Cuts at H's Place",
+    title: "Hairdresser in Bacchus Marsh",
     description:
       "Bacchus Marsh's go-to colour and extension specialists, just 15 minutes away in Melton. Balayage, blonde, foils, hair extensions and precision cuts at H's Place Hair Studio.",
     eyebrow: 'Serving Bacchus Marsh, VIC',
@@ -47,7 +47,7 @@ export const areas = {
   'caroline-springs': {
     suburb: 'Caroline Springs',
     region: 'Caroline Springs, VIC',
-    title: "Hairdresser Caroline Springs | Balayage & Extensions at H's Place",
+    title: "Hairdresser in Caroline Springs",
     description:
       "Caroline Springs' go-to balayage and hair extensions specialists, just 15 to 20 minutes away in Melton. Keune master colourists, premium hair extensions, free parking. Also serving Hillside and Taylors Hill.",
     eyebrow: 'Serving Caroline Springs, VIC',
@@ -90,7 +90,7 @@ export const areas = {
   'melton-south': {
     suburb: 'Melton South',
     region: 'Melton South, VIC 3338',
-    title: "Hairdresser Melton South | H's Place Hair Studio",
+    title: "Hairdresser Melton South: H's Place Hair Studio",
     description:
       "Melton South's nearest specialist hair salon. Five minutes from the postcode 3338 estates. Balayage, blonde, hair extensions and precision cuts at H's Place.",
     eyebrow: 'Serving Melton South, VIC 3338',
@@ -132,7 +132,7 @@ export const areas = {
   'melton-west': {
     suburb: 'Melton West',
     region: 'Melton West, VIC 3337',
-    title: "Hairdresser Melton West | H's Place Hair Studio Melton",
+    title: "Hairdresser Melton West: H's Place Hair Studio Melton",
     description:
       "Melton West's local specialist colour salon. Five-minute drive from the Coburns Road and Westmelton areas. Balayage, blonde, hair extensions, precision cuts at H's Place.",
     eyebrow: 'Serving Melton West, VIC 3337',
@@ -174,7 +174,7 @@ export const areas = {
   'brookfield': {
     suburb: 'Brookfield',
     region: 'Brookfield, VIC 3338',
-    title: "Hairdresser Brookfield | Family-Friendly Salon at H's Place",
+    title: "Hairdresser Brookfield for Families",
     description:
       "Hair salon for Brookfield families. Specialist colour, balayage, hair extensions and family cuts at H's Place Hair Studio Melton, 10 minutes from Brookfield Drive.",
     eyebrow: 'Serving Brookfield, VIC 3338',
@@ -216,7 +216,7 @@ export const areas = {
   'kurunjang': {
     suburb: 'Kurunjang',
     region: 'Kurunjang, VIC 3337',
-    title: "Hairdresser Kurunjang | H's Place Hair Studio Melton",
+    title: "Hairdresser Kurunjang: H's Place Hair Studio Melton",
     description:
       "Local hair salon for Kurunjang. Specialist colour, balayage, hair extensions and family cuts at H's Place, 8 minutes south down High Street.",
     eyebrow: 'Serving Kurunjang, VIC 3337',
